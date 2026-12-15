@@ -10,6 +10,18 @@ $$F(2,n) = \frac{2n}{2n-1}, \qquad n\ge 2.$$
 
 The loss ratio is $4/3$ at $n=2$ and $6/5$ at $n=3$. The [earlier companion](https://github.com/SamPetkov/f23-planar-data-selection) treats the three-point selection problem.
 
+<!-- mathematical-illustration -->
+## Can three points recover the mean of six?
+
+Take four copies of $(1,-1)$ and one each of $(1,5)$ and $(-5,-1)$. Their mean is the origin. Pick any three points, even repeating a point as often as you like. If you take the second point $b$ times and the third $c$ times, the average is $(1-2c,2b-1)$. Both coordinates are odd integers, so you miss the origin by at least $1$ in each direction.
+
+That miss costs exactly $2$ in the best case. The mean squared distance to all six data points rises from $10$ to $12$, a **20% increase**. Can any planar data set force a larger percentage increase with three picks? The paper answers this question of Hanneke, Moran, Shlimovich and Yehudayoff for every sample size $n\ge2$. By comparing three candidate averages on a small triangle, it proves that the worst possible loss ratio is $2n/(2n-1)$.
+
+![Three colored tokens converge at each of ten possible sample means. The four closest means lie on a circle around the origin.](docs/intuition/motion.gif)
+
+The animation enumerates all ten selections up to order in this six-point example, where four averages attain the sharp ratio $12/10=6/5$. [Reproduce the animation](docs/intuition/make_motion.py)
+<!-- /mathematical-illustration -->
+
 ## The triangle construction
 
 The proof first preserves the mean while reducing the support to at most three points and keeping the variance from increasing. Given their weights $p$, choose three nonnegative integers $k_i$ summing to $n-1$ with $(n-1)k_i\le n^2p_i$. Each candidate selection adds one last point to these counts. Give candidate $i$ probability
