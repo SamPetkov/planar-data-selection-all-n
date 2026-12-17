@@ -1,5 +1,7 @@
 # Planar data selection for every sample size
 
+[Lean proofs](lean/) · [Scope and assumptions](lean/SCOPE.md) · [Axiom checks for 22 declarations](lean/VERIFICATION.md) · [Replay instructions](lean/REPLAY.md)
+
 Samuil Petkov · Department of Physics, École normale supérieure, Université PSL
 
 [Hexagon 2611.00511v1](https://hexagonmath.org/2611.00511v1) · [PDF](https://hexagonmath.org/pdf/2611.00511v1) · [LaTeX source](paper/main.tex)
@@ -40,7 +42,7 @@ python -B check_triangle.py
 
 [The checker](check_triangle.py) constructs a legal triangle for every ordered triple of nonnegative weights with common denominator 1 through 13 and each $n$ from 2 through 16. It checks all six independent entries of the matrix identity by clearing denominators, rejects any selection of a zero-weight label with positive probability, and enumerates the losses for the equality examples. The run covers 8,385 certificates, counting representations with different denominators separately.
 
-The universal result, including support reduction and positivity of the remainder matrix, rests on the written proof. This companion has no Lean formalization.
+The universal result, including support reduction and positivity of the remainder matrix, rests on the written proof.
 
 ## Source and attribution
 

@@ -1,0 +1,24 @@
+import PlanarDataSelection
+
+#print axioms PlanarDataSelection.multisetLoss_eq_var_add_sqDist
+#print axioms PlanarDataSelection.ratio_le_iff_qn_le
+#print axioms PlanarDataSelection.support_reduction
+#print axioms PlanarDataSelection.qn_le_of_three_point_bound
+#print axioms PlanarDataSelection.extract_selection
+#print axioms PlanarDataSelection.exact_of_moments
+#print axioms PlanarDataSelection.cornerCertificate
+#print axioms PlanarDataSelection.centralCertificate
+#print axioms PlanarDataSelection.prop_cover
+#print axioms PlanarDataSelection.triangle_secondMoment_eq
+#print axioms PlanarDataSelection.triangleRemainder_psd
+#print axioms PlanarDataSelection.exists_triangle_counts
+#print axioms PlanarDataSelection.exists_certificate
+#print axioms PlanarDataSelection.prop_lower
+#print axioms PlanarDataSelection.noncollinearSix_ratio
+#print axioms PlanarDataSelection.triangle_identity_general
+#print axioms PlanarDataSelection.triangleRemainderGen_psd
+#print axioms PlanarDataSelection.floor_sum_lower_bound_general
+#print axioms PlanarDataSelection.upper_bound_via_exact_certificate
+#print axioms PlanarDataSelection.theorem_all
+#print axioms PlanarDataSelection.theorem_main
+#print axioms PlanarDataSelection.theorem_two
